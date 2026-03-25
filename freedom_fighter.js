@@ -2,7 +2,6 @@ let pics = document.getElementById("pics");
 let favorites = document.getElementById("favorites");
 let actions = document.getElementById("actions");
 let imageCounter = 0;
-let originalOrder = [];
 
 function updateCounter() {
     let counter = document.getElementById("counter");
@@ -61,3 +60,5 @@ favorites.addEventListener("click", function (event) {
         updateCounter();
     }
 });
+
+updateCounter();
